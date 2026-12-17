@@ -1,0 +1,33 @@
+{
+  "eta_features": [
+    "kinematic_base_sec",
+    "seg_dist_m",
+    "live_speed_mps",
+    "link_speed_mps",
+    "congestion_idx",
+    "demand_factor",
+    "stop_q_factor",
+    "waiting_pax",
+    "load_ratio",
+    "forward_headway_sec",
+    "is_next_stop"
+  ],
+  "bunch_features": [
+    "headway_ratio",
+    "physical_spacing_m",
+    "closing_speed_kmh",
+    "queue_imbalance",
+    "stop_q_factor",
+    "congestion_idx",
+    "demand_factor"
+  ],
+  "training_samples": 8697,
+  "eta_samples": 3977,
+  "bunch_samples": 4720,
+  "eta_trees": 48,
+  "bunch_trees": 36,
+  "max_depth": 4,
+  "training_source": "Casabus Simulator Rollouts (20 Lines \u00b7 5 Scenarios)",
+  "validation_source": "No independent validation is computed by this training code.",
+  "xgboost_version": "2.1.2"
+}

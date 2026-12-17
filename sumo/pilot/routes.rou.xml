@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+  <vType id="casabus_std" vClass="bus" guiShape="bus" length="12" minGap="2.5" maxSpeed="11.11" accel="1.2" decel="2.2" sigma="0.4" personCapacity="85"/>
+  <route id="R_L05" edges="e01 e12 e23"/>
+  <vehicle id="L05-01" type="casabus_std" route="R_L05" depart="0" departLane="0" departSpeed="5">
+    <stop busStop="L05_0" duration="12"/>
+    <stop busStop="L05_1" duration="12"/>
+    <stop busStop="L05_2" duration="12"/>
+  </vehicle>
+  <vehicle id="L05-02" type="casabus_std" route="R_L05" depart="20" departLane="0" departSpeed="5">
+    <stop busStop="L05_0" duration="12"/>
+    <stop busStop="L05_1" duration="12"/>
+    <stop busStop="L05_2" duration="12"/>
+  </vehicle>
+  <vehicle id="L05-03" type="casabus_std" route="R_L05" depart="40" departLane="0" departSpeed="5">
+    <stop busStop="L05_0" duration="12"/>
+    <stop busStop="L05_1" duration="12"/>
+    <stop busStop="L05_2" duration="12"/>
+  </vehicle>
+  <vehicle id="L05-04" type="casabus_std" route="R_L05" depart="60" departLane="0" departSpeed="5">
+    <stop busStop="L05_0" duration="12"/>
+    <stop busStop="L05_1" duration="12"/>
+    <stop busStop="L05_2" duration="12"/>
+  </vehicle>
+</routes>

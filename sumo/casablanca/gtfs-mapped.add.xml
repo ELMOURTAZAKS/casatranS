@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-16 12:31:13.214258 by gtfs2pt.py UNKNOWN
+<configuration>
+    <gtfs value="/app/sumo/casablanca/l005-direction-samples.zip"/>
+    <date value="20260515"/>
+    <fcd value="/app/sumo/casablanca/fcd"/>
+    <modes value="bus"/>
+    <verbose value="True"/>
+    <bbox value="-7.726102,33.527515,-7.594246,33.628772"/>
+    <network value="/app/sumo/casablanca/casablanca.net.xml"/>
+    <route-output value="/app/sumo/casablanca/gtfs-mapped.rou.xml"/>
+    <additional-output value="/app/sumo/casablanca/gtfs-mapped.add.xml"/>
+    <warn-unmapped value="True"/>
+    <warning-output value="/app/sumo/casablanca/gtfs-unmapped.xml"/>
+    <min-stops value="2"/>
+</configuration>
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).0" lane="-721626740#6_0" startPos="5.76" endPos="18.76" friendlyPos="true" name="Terminus Abouab Al Oulfa"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).1" lane="-514421503#4_0" startPos="2.73" endPos="15.73" friendlyPos="true" name="Terminus Riad Al Oulfa 3"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).2" lane="-300219335_0" startPos="75.75" endPos="88.75" friendlyPos="true" name="Al Wattassine"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).3" lane="722140854#1_0" startPos="73.04" endPos="86.04" friendlyPos="true" name="Terminus Riad Al Oulfa"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).4" lane="598207454#6_0" startPos="0.00" endPos="13.00" friendlyPos="true" name="Residence Riad Al Oulfa"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).5" lane="722140853#0_0" startPos="12.99" endPos="25.99" friendlyPos="true" name="Commissariat Riad Al Oulfa"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).6" lane="-594748223#6_0" startPos="0.00" endPos="13.00" friendlyPos="true" name="Lotissement Saklia"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).7" lane="-117821468#2_0" startPos="29.73" endPos="42.73" friendlyPos="true" name="Hamam Skoura"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).8" lane="598916640#0_0" startPos="53.96" endPos="66.96" friendlyPos="true" name="Route De Sidi Abderrahmane"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).9" lane="-1364934370#4_0" startPos="82.89" endPos="95.89" friendlyPos="true" name="Morocco Mall"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).10" lane="-1364934372#1_0" startPos="19.35" endPos="32.35" friendlyPos="true" name="Sindibad"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).11" lane="-30134252#1_0" startPos="96.15" endPos="109.15" friendlyPos="true" name="Acces Plage N°13"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).12" lane="-597917979#2_0" startPos="104.04" endPos="117.04" friendlyPos="true" name="Boulevard L'Ocean Atlantique"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).13" lane="-1364955038_0" startPos="0.86" endPos="13.86" friendlyPos="true" name="Ain Diab"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).14" lane="-1367402061#0_0" startPos="122.93" endPos="135.93" friendlyPos="true" name="Cinema Megarama"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).15" lane="1525542305#1_0" startPos="36.12" endPos="49.12" friendlyPos="true" name="Plage Lalla Meriem"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).16" lane="1029647101#3_0" startPos="41.78" endPos="54.78" friendlyPos="true" name="Phare El Hank"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).17" lane="1370804446#1_0" startPos="61.70" endPos="74.70" friendlyPos="true" name="Promenade Maritime">
+        <access friendlyPos="true" lane="-97560296#1_0" pos="25.70" length="82.06"/>
+        <access friendlyPos="true" lane="1037519502#15_0" pos="0.00" length="90.26"/>
+        <access friendlyPos="true" lane="1038257514#2_0" pos="18.00" length="85.29"/>
+        <access friendlyPos="true" lane="1038257515#2_0" pos="9.27" length="72.35"/>
+        <access friendlyPos="true" lane="1038257523#12_0" pos="43.66" length="69.41"/>
+        <access friendlyPos="true" lane="1038257523#13_0" pos="7.67" length="66.75"/>
+        <access friendlyPos="true" lane="1038257523#14_0" pos="0.00" length="84.29"/>
+        <access friendlyPos="true" lane="1351684376#1_0" pos="74.79" length="5.64"/>
+        <access friendlyPos="true" lane="1351684382_0" pos="156.75" length="49.31"/>
+        <access friendlyPos="true" lane="97560296#1_0" pos="47.62" length="77.26"/>
+    </busStop>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).18" lane="57899747#0_0" startPos="7.99" endPos="20.99" friendlyPos="true" name="Quartier Loubila">
+        <access friendlyPos="true" lane="-311534465#7_0" pos="64.99" length="78.04"/>
+        <access friendlyPos="true" lane="-392475293_0" pos="0.00" length="85.24"/>
+        <access friendlyPos="true" lane="1037519502#21_0" pos="51.98" length="68.88"/>
+        <access friendlyPos="true" lane="1038257523#4_0" pos="38.33" length="51.62"/>
+        <access friendlyPos="true" lane="1351684404#1_0" pos="0.00" length="79.36"/>
+        <access friendlyPos="true" lane="1351684413#1_0" pos="0.20" length="82.31"/>
+        <access friendlyPos="true" lane="1530166782_0" pos="0.20" length="80.15"/>
+        <access friendlyPos="true" lane="311534465#6_0" pos="19.73" length="80.42"/>
+        <access friendlyPos="true" lane="311534465#7_0" pos="0.00" length="73.23"/>
+        <access friendlyPos="true" lane="595886581#0_0" pos="50.46" length="6.23"/>
+    </busStop>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).19" lane="-1315425580#0_0" startPos="51.98" endPos="64.98" friendlyPos="true" name="Mosquee Hassan 2"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).20" lane="204046348#3_0" startPos="154.49" endPos="167.49" friendlyPos="true" name="Marina"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).21" lane="57899744#8_0" startPos="37.15" endPos="50.15" friendlyPos="true" name="Mosquee Ould El Hamra"/>
+    <busStop id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',).22" lane="422535830#1_0" startPos="34.27" endPos="47.27" friendlyPos="true" name="Terminus Casa Port"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).1" lane="422535830#4_0" startPos="6.25" endPos="19.25" friendlyPos="true" name="Mosquee Ould El Hamra"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).2" lane="422535963#1_0" startPos="83.95" endPos="96.95" friendlyPos="true" name="Marina"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).3" lane="1315425580#0_0" startPos="32.56" endPos="45.56" friendlyPos="true" name="Mosquee Hassan 2"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).4" lane="57899742#2_0" startPos="246.60" endPos="259.60" friendlyPos="true" name="Quartier Loubila">
+        <access friendlyPos="true" lane="1037519500#0_0" pos="0.00" length="47.38"/>
+        <access friendlyPos="true" lane="1037519500#1_0" pos="0.00" length="56.76"/>
+        <access friendlyPos="true" lane="1037519500#2_0" pos="0.00" length="86.55"/>
+        <access friendlyPos="true" lane="1037519502#21_0" pos="65.47" length="35.61"/>
+        <access friendlyPos="true" lane="1037519502#22_0" pos="0.00" length="57.75"/>
+        <access friendlyPos="true" lane="1038257523#3_0" pos="61.30" length="50.31"/>
+        <access friendlyPos="true" lane="1038257523#4_0" pos="26.23" length="17.17"/>
+        <access friendlyPos="true" lane="1351684405_0" pos="0.00" length="93.99"/>
+        <access friendlyPos="true" lane="1351684410#1_0" pos="0.20" length="90.17"/>
+        <access friendlyPos="true" lane="595886581#0_0" pos="60.41" length="42.20"/>
+    </busStop>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).5" lane="-1370804446#1_0" startPos="114.06" endPos="127.06" friendlyPos="true" name="Promenade Maritime">
+        <access friendlyPos="true" lane="1037519502#14_0" pos="40.77" length="47.38"/>
+        <access friendlyPos="true" lane="1037519502#15_0" pos="0.00" length="48.12"/>
+        <access friendlyPos="true" lane="1038257514#2_0" pos="18.00" length="60.05"/>
+        <access friendlyPos="true" lane="1038257515#1_0" pos="31.89" length="51.32"/>
+        <access friendlyPos="true" lane="1038257515#2_0" pos="9.27" length="30.11"/>
+        <access friendlyPos="true" lane="1038257523#12_0" pos="43.66" length="28.02"/>
+        <access friendlyPos="true" lane="1038257523#13_0" pos="4.21" length="24.36"/>
+        <access friendlyPos="true" lane="1038257523#14_0" pos="0.00" length="61.63"/>
+        <access friendlyPos="true" lane="1351684376#1_0" pos="78.76" length="36.65"/>
+        <access friendlyPos="true" lane="1351684382_0" pos="153.05" length="6.96"/>
+    </busStop>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).6" lane="-1029647101#3_0" startPos="35.18" endPos="48.18" friendlyPos="true" name="Phare El Hank"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).7" lane="-1525542305#1_0" startPos="203.57" endPos="216.57" friendlyPos="true" name="Plage Lalla Meriem"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).8" lane="1367402061#0_0" startPos="28.67" endPos="41.67" friendlyPos="true" name="Cinema Megarama"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).9" lane="1364955037_0" startPos="0.83" endPos="13.83" friendlyPos="true" name="Ain Diab"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).10" lane="597917979#2_0" startPos="96.96" endPos="109.96" friendlyPos="true" name="Boulevard L'Ocean Atlantique"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).11" lane="1364938258_0" startPos="0.00" endPos="13.00" friendlyPos="true" name="Acces Plage N°13"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).12" lane="1364934372#3_0" startPos="0.00" endPos="13.00" friendlyPos="true" name="Sindibad"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).13" lane="1364934370#4_0" startPos="64.02" endPos="77.02" friendlyPos="true" name="Morocco Mall"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).14" lane="598916639#1_0" startPos="165.62" endPos="178.62" friendlyPos="true" name="Route De Sidi Abderrahmane"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).15" lane="117821468#2_0" startPos="35.67" endPos="48.67" friendlyPos="true" name="Hamam Skoura"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).16" lane="594748223#7_0" startPos="0.00" endPos="13.00" friendlyPos="true" name="Lotissement Saklia"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).17" lane="38847262#5_0" startPos="0.00" endPos="13.00" friendlyPos="true" name="Commissariat Riad Al Oulfa"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).18" lane="116018781#3_0" startPos="95.40" endPos="108.40" friendlyPos="true" name="Residence Riad Al Oulfa"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).19" lane="116018781#8_0" startPos="10.31" endPos="23.31" friendlyPos="true" name="Terminus Riad Al Oulfa"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).20" lane="421685171#9_0" startPos="0.00" endPos="13.00" friendlyPos="true" name="Al Wattassine"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).21" lane="514421503#4_0" startPos="15.93" endPos="28.93" friendlyPos="true" name="Terminus Riad Al Oulfa 3"/>
+    <busStop id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',).22" lane="721626740#6_0" startPos="44.23" endPos="57.23" friendlyPos="true" name="Terminus Abouab Al Oulfa"/>
+</additional>

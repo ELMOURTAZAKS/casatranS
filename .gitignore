@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Large SUMO network and regional OSM inputs are provisioned outside Git.
+/sumo/casablanca/casablanca.net.xml
+/sumo/casablanca/casablanca-route.osm.xml
+/sumo/casablanca/morocco-latest.osm.pbf
+/artifacts/sumo/*/casablanca.net.xml
+/artifacts/sumo/*/casablanca-route.osm.xml

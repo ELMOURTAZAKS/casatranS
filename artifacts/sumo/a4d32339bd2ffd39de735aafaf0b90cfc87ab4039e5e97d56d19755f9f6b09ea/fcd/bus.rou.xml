@@ -1,0 +1,162 @@
+<routes>
+    <vehicle id="('L001_0_WEEKDAY_20260507-LJ905-48713-48',)" route="('L001_0_WEEKDAY_20260507-LJ905-48713-48',)" type="bus" depart="49800" line="('L001_0_WEEKDAY_20260507-LJ905-48713-48',)">
+        <param key="gtfs.route_name" value="L001"/>
+        <param key="gtfs.trip_headsign" value="Terminus Aéroport Mohamed V"/>
+    </vehicle>
+    <vehicle id="('L001_1_WEEKDAY_20260507-LJ905-48713-47',)" route="('L001_1_WEEKDAY_20260507-LJ905-48713-47',)" type="bus" depart="45300" line="('L001_1_WEEKDAY_20260507-LJ905-48713-47',)">
+        <param key="gtfs.route_name" value="L001"/>
+        <param key="gtfs.trip_headsign" value="Terminus Casa Port"/>
+    </vehicle>
+    <vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" route="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" type="bus" depart="25200" line="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)">
+        <param key="gtfs.route_name" value="L005"/>
+        <param key="gtfs.trip_headsign" value="Terminus Casa Port"/>
+    </vehicle>
+    <vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" route="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" type="bus" depart="28800" line="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)">
+        <param key="gtfs.route_name" value="L005"/>
+        <param key="gtfs.trip_headsign" value="Terminus Abouab Al Oulfa"/>
+    </vehicle>
+    <vehicle id="('L006_0_WEEKDAY_20260507-LJ685-48606-4029',)" route="('L006_0_WEEKDAY_20260507-LJ685-48606-4029',)" type="bus" depart="51000" line="('L006_0_WEEKDAY_20260507-LJ685-48606-4029',)">
+        <param key="gtfs.route_name" value="L006"/>
+        <param key="gtfs.trip_headsign" value="Terminus Place Nations Unies"/>
+    </vehicle>
+    <vehicle id="('L006_1_WEEKDAY_20260507-LJ685-48606-4071',)" route="('L006_1_WEEKDAY_20260507-LJ685-48606-4071',)" type="bus" depart="47100" line="('L006_1_WEEKDAY_20260507-LJ685-48606-4071',)">
+        <param key="gtfs.route_name" value="L006"/>
+        <param key="gtfs.trip_headsign" value="Terminus Tah"/>
+    </vehicle>
+    <vehicle id="('L007_0_WEEKDAY_20260507-LJ905-48607-6102',)" route="('L007_0_WEEKDAY_20260507-LJ905-48607-6102',)" type="bus" depart="61800" line="('L007_0_WEEKDAY_20260507-LJ905-48607-6102',)">
+        <param key="gtfs.route_name" value="L007"/>
+        <param key="gtfs.trip_headsign" value="Terminus Place Nations Unies"/>
+    </vehicle>
+    <vehicle id="('L007_1_WEEKDAY_20260507-LJ905-48607-6208',)" route="('L007_1_WEEKDAY_20260507-LJ905-48607-6208',)" type="bus" depart="57900" line="('L007_1_WEEKDAY_20260507-LJ905-48607-6208',)">
+        <param key="gtfs.route_name" value="L007"/>
+        <param key="gtfs.trip_headsign" value="Terminus Sidi Maarouf"/>
+    </vehicle>
+    <vehicle id="('L011_0_WEEKDAY_20260507-LJ736-48611-3537',)" route="('L011_0_WEEKDAY_20260507-LJ736-48611-3537',)" type="bus" depart="54900" line="('L011_0_WEEKDAY_20260507-LJ736-48611-3537',)">
+        <param key="gtfs.route_name" value="L011"/>
+        <param key="gtfs.trip_headsign" value="Terminus Daouliz"/>
+    </vehicle>
+    <vehicle id="('L011_1_WEEKDAY_20260507-LJ736-48611-3591',)" route="('L011_1_WEEKDAY_20260507-LJ736-48611-3591',)" type="bus" depart="59640" line="('L011_1_WEEKDAY_20260507-LJ736-48611-3591',)">
+        <param key="gtfs.route_name" value="L011"/>
+        <param key="gtfs.trip_headsign" value="Terminus Salmia"/>
+    </vehicle>
+    <vehicle id="('L013_0_WEEKDAY_20260507-LJ685-48602-4041',)" route="('L013_0_WEEKDAY_20260507-LJ685-48602-4041',)" type="bus" depart="41400" line="('L013_0_WEEKDAY_20260507-LJ685-48602-4041',)">
+        <param key="gtfs.route_name" value="L013"/>
+        <param key="gtfs.trip_headsign" value="Terminus Commune Sidi Belyoutte"/>
+    </vehicle>
+    <vehicle id="('L013_1_WEEKDAY_20260507-LJ685-48602-4129',)" route="('L013_1_WEEKDAY_20260507-LJ685-48602-4129',)" type="bus" depart="37800" line="('L013_1_WEEKDAY_20260507-LJ685-48602-4129',)">
+        <param key="gtfs.route_name" value="L013"/>
+        <param key="gtfs.trip_headsign" value="Terminus Kasbat Lamine"/>
+    </vehicle>
+    <vehicle id="('L019_0_WEEKDAY_20260507-LJ685-48619-8502',)" route="('L019_0_WEEKDAY_20260507-LJ685-48619-8502',)" type="bus" depart="21000" line="('L019_0_WEEKDAY_20260507-LJ685-48619-8502',)">
+        <param key="gtfs.route_name" value="L019"/>
+        <param key="gtfs.trip_headsign" value="Terminus Place Nations Unies"/>
+    </vehicle>
+    <vehicle id="('L019_1_WEEKDAY_20260507-LJ685-48619-8600',)" route="('L019_1_WEEKDAY_20260507-LJ685-48619-8600',)" type="bus" depart="24300" line="('L019_1_WEEKDAY_20260507-LJ685-48619-8600',)">
+        <param key="gtfs.route_name" value="L019"/>
+        <param key="gtfs.trip_headsign" value="Terminus Riad Al Oulfa 3"/>
+    </vehicle>
+    <vehicle id="('L020_0_WEEKDAY_20260507-LJ685-48620-3033',)" route="('L020_0_WEEKDAY_20260507-LJ685-48620-3033',)" type="bus" depart="35100" line="('L020_0_WEEKDAY_20260507-LJ685-48620-3033',)">
+        <param key="gtfs.route_name" value="L020"/>
+        <param key="gtfs.trip_headsign" value="Terminus La Gare Routiere"/>
+    </vehicle>
+    <vehicle id="('L020_1_WEEKDAY_20260507-LJ685-48620-3124',)" route="('L020_1_WEEKDAY_20260507-LJ685-48620-3124',)" type="bus" depart="30900" line="('L020_1_WEEKDAY_20260507-LJ685-48620-3124',)">
+        <param key="gtfs.route_name" value="L020"/>
+        <param key="gtfs.trip_headsign" value="Terminus Riad Al Oulfa"/>
+    </vehicle>
+    <vehicle id="('L022_0_WEEKDAY_20260507-LJ685-48622-4063',)" route="('L022_0_WEEKDAY_20260507-LJ685-48622-4063',)" type="bus" depart="69900" line="('L022_0_WEEKDAY_20260507-LJ685-48622-4063',)">
+        <param key="gtfs.route_name" value="L022"/>
+        <param key="gtfs.trip_headsign" value="Terminus Place Nations Unies"/>
+    </vehicle>
+    <vehicle id="('L022_1_WEEKDAY_20260507-LJ685-48622-4133',)" route="('L022_1_WEEKDAY_20260507-LJ685-48622-4133',)" type="bus" depart="73200" line="('L022_1_WEEKDAY_20260507-LJ685-48622-4133',)">
+        <param key="gtfs.route_name" value="L022"/>
+        <param key="gtfs.trip_headsign" value="Terminus Mandarouna"/>
+    </vehicle>
+    <vehicle id="('L023_0_WEEKDAY_20260507-LJ767-48623-5076',)" route="('L023_0_WEEKDAY_20260507-LJ767-48623-5076',)" type="bus" depart="70800" line="('L023_0_WEEKDAY_20260507-LJ767-48623-5076',)">
+        <param key="gtfs.route_name" value="L023"/>
+        <param key="gtfs.trip_headsign" value="Terminus Cinema Rif"/>
+    </vehicle>
+    <vehicle id="('L023_1_WEEKDAY_20260507-LJ767-48623-5148',)" route="('L023_1_WEEKDAY_20260507-LJ767-48623-5148',)" type="bus" depart="66900" line="('L023_1_WEEKDAY_20260507-LJ767-48623-5148',)">
+        <param key="gtfs.route_name" value="L023"/>
+        <param key="gtfs.trip_headsign" value="Terminus El Mansouria"/>
+    </vehicle>
+    <vehicle id="('L031_0_WEEKDAY_20260507-LJ685-48603-1017',)" route="('L031_0_WEEKDAY_20260507-LJ685-48603-1017',)" type="bus" depart="72600" line="('L031_0_WEEKDAY_20260507-LJ685-48603-1017',)">
+        <param key="gtfs.route_name" value="L031"/>
+        <param key="gtfs.trip_headsign" value="Terminus Place Sraghna 2"/>
+    </vehicle>
+    <vehicle id="('L031_1_WEEKDAY_20260507-LJ685-48603-1036',)" route="('L031_1_WEEKDAY_20260507-LJ685-48603-1036',)" type="bus" depart="75600" line="('L031_1_WEEKDAY_20260507-LJ685-48603-1036',)">
+        <param key="gtfs.route_name" value="L031"/>
+        <param key="gtfs.trip_headsign" value="Terminus Sidi Maarouf"/>
+    </vehicle>
+    <vehicle id="('L033_0_WEEKDAY_20260507-LJ767-48633-4142',)" route="('L033_0_WEEKDAY_20260507-LJ767-48633-4142',)" type="bus" depart="72900" line="('L033_0_WEEKDAY_20260507-LJ767-48633-4142',)">
+        <param key="gtfs.route_name" value="L033"/>
+        <param key="gtfs.trip_headsign" value="Terminus Place La Concorde"/>
+    </vehicle>
+    <vehicle id="('L033_1_WEEKDAY_20260507-LJ767-48633-4274',)" route="('L033_1_WEEKDAY_20260507-LJ767-48633-4274',)" type="bus" depart="69600" line="('L033_1_WEEKDAY_20260507-LJ767-48633-4274',)">
+        <param key="gtfs.route_name" value="L033"/>
+        <param key="gtfs.trip_headsign" value="Terminus Anassi"/>
+    </vehicle>
+    <vehicle id="('L038_0_WEEKDAY_20260507-LJ685-48638-4061',)" route="('L038_0_WEEKDAY_20260507-LJ685-48638-4061',)" type="bus" depart="55620" line="('L038_0_WEEKDAY_20260507-LJ685-48638-4061',)">
+        <param key="gtfs.route_name" value="L038"/>
+        <param key="gtfs.trip_headsign" value="Terminus El Hank"/>
+    </vehicle>
+    <vehicle id="('L038_1_WEEKDAY_20260507-LJ685-48638-4136',)" route="('L038_1_WEEKDAY_20260507-LJ685-48638-4136',)" type="bus" depart="51000" line="('L038_1_WEEKDAY_20260507-LJ685-48638-4136',)">
+        <param key="gtfs.route_name" value="L038"/>
+        <param key="gtfs.trip_headsign" value="Terminus Hay El Falah"/>
+    </vehicle>
+    <vehicle id="('L039_0_WEEKDAY_20260507-LJ685-48824-1019',)" route="('L039_0_WEEKDAY_20260507-LJ685-48824-1019',)" type="bus" depart="59400" line="('L039_0_WEEKDAY_20260507-LJ685-48824-1019',)">
+        <param key="gtfs.route_name" value="L039"/>
+        <param key="gtfs.trip_headsign" value="Terminus Gare Ouled Ziane"/>
+    </vehicle>
+    <vehicle id="('L039_1_WEEKDAY_20260507-LJ685-48824-1047',)" route="('L039_1_WEEKDAY_20260507-LJ685-48824-1047',)" type="bus" depart="64800" line="('L039_1_WEEKDAY_20260507-LJ685-48824-1047',)">
+        <param key="gtfs.route_name" value="L039"/>
+        <param key="gtfs.trip_headsign" value="Terminus Lmzabienne"/>
+    </vehicle>
+    <vehicle id="('L040_0_WEEKDAY_20260507-LJ685-48640-1006',)" route="('L040_0_WEEKDAY_20260507-LJ685-48640-1006',)" type="bus" depart="65400" line="('L040_0_WEEKDAY_20260507-LJ685-48640-1006',)">
+        <param key="gtfs.route_name" value="L040"/>
+        <param key="gtfs.trip_headsign" value="Terminus Place Ouad Lmakhazin"/>
+    </vehicle>
+    <vehicle id="('L040_1_WEEKDAY_20260507-LJ685-48640-1015',)" route="('L040_1_WEEKDAY_20260507-LJ685-48640-1015',)" type="bus" depart="75600" line="('L040_1_WEEKDAY_20260507-LJ685-48640-1015',)">
+        <param key="gtfs.route_name" value="L040"/>
+        <param key="gtfs.trip_headsign" value="Terminus Tacharouk"/>
+    </vehicle>
+    <vehicle id="('L043_0_WEEKDAY_20260507-LJ685-48643-3098',)" route="('L043_0_WEEKDAY_20260507-LJ685-48643-3098',)" type="bus" depart="71400" line="('L043_0_WEEKDAY_20260507-LJ685-48643-3098',)">
+        <param key="gtfs.route_name" value="L043"/>
+        <param key="gtfs.trip_headsign" value="Terminus Hopital Sofi"/>
+    </vehicle>
+    <vehicle id="('L043_1_WEEKDAY_20260507-LJ685-48643-3202',)" route="('L043_1_WEEKDAY_20260507-LJ685-48643-3202',)" type="bus" depart="75000" line="('L043_1_WEEKDAY_20260507-LJ685-48643-3202',)">
+        <param key="gtfs.route_name" value="L043"/>
+        <param key="gtfs.trip_headsign" value="Terminus Doha"/>
+    </vehicle>
+    <vehicle id="('L050_0_WEEKDAY_20260507-LJ905-48650-8202',)" route="('L050_0_WEEKDAY_20260507-LJ905-48650-8202',)" type="bus" depart="62100" line="('L050_0_WEEKDAY_20260507-LJ905-48650-8202',)">
+        <param key="gtfs.route_name" value="L050"/>
+        <param key="gtfs.trip_headsign" value="Terminus Commune Sidi Belyoutte"/>
+    </vehicle>
+    <vehicle id="('L050_1_WEEKDAY_20260507-LJ905-48650-8423',)" route="('L050_1_WEEKDAY_20260507-LJ905-48650-8423',)" type="bus" depart="58080" line="('L050_1_WEEKDAY_20260507-LJ905-48650-8423',)">
+        <param key="gtfs.route_name" value="L050"/>
+        <param key="gtfs.trip_headsign" value="Terminus Rahma"/>
+    </vehicle>
+    <vehicle id="('L051_0_WEEKDAY_20260507-LJ905-48605-5010',)" route="('L051_0_WEEKDAY_20260507-LJ905-48605-5010',)" type="bus" depart="24900" line="('L051_0_WEEKDAY_20260507-LJ905-48605-5010',)">
+        <param key="gtfs.route_name" value="L051"/>
+        <param key="gtfs.trip_headsign" value="Terminus La Gare Routiere"/>
+    </vehicle>
+    <vehicle id="('L051_1_WEEKDAY_20260507-LJ905-48605-5107',)" route="('L051_1_WEEKDAY_20260507-LJ905-48605-5107',)" type="bus" depart="30000" line="('L051_1_WEEKDAY_20260507-LJ905-48605-5107',)">
+        <param key="gtfs.route_name" value="L051"/>
+        <param key="gtfs.trip_headsign" value="Terminus Rahma"/>
+    </vehicle>
+    <vehicle id="('L055_0_WEEKDAY_20260507-LJ736-48655-2552',)" route="('L055_0_WEEKDAY_20260507-LJ736-48655-2552',)" type="bus" depart="65100" line="('L055_0_WEEKDAY_20260507-LJ736-48655-2552',)">
+        <param key="gtfs.route_name" value="L055"/>
+        <param key="gtfs.trip_headsign" value="Terminus Moulay Youssef"/>
+    </vehicle>
+    <vehicle id="('L055_1_WEEKDAY_20260507-LJ736-48655-2612',)" route="('L055_1_WEEKDAY_20260507-LJ736-48655-2612',)" type="bus" depart="69900" line="('L055_1_WEEKDAY_20260507-LJ736-48655-2612',)">
+        <param key="gtfs.route_name" value="L055"/>
+        <param key="gtfs.trip_headsign" value="Terminus Lahraouiyine 1"/>
+    </vehicle>
+    <vehicle id="('L056_0_WEEKDAY_20260507-LJ685-48656-1012',)" route="('L056_0_WEEKDAY_20260507-LJ685-48656-1012',)" type="bus" depart="51600" line="('L056_0_WEEKDAY_20260507-LJ685-48656-1012',)">
+        <param key="gtfs.route_name" value="L056"/>
+        <param key="gtfs.trip_headsign" value="Terminus Maarif 2"/>
+    </vehicle>
+    <vehicle id="('L056_1_WEEKDAY_20260507-LJ685-48656-1033',)" route="('L056_1_WEEKDAY_20260507-LJ685-48656-1033',)" type="bus" depart="57300" line="('L056_1_WEEKDAY_20260507-LJ685-48656-1033',)">
+        <param key="gtfs.route_name" value="L056"/>
+        <param key="gtfs.trip_headsign" value="Terminus Tacharouk"/>
+    </vehicle>
+</routes>

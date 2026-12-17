@@ -1,0 +1,3 @@
+ALTER TABLE transit_stops
+    ADD COLUMN IF NOT EXISTS gtfs_stop_id VARCHAR(64),
+    ADD COLUMN IF NOT EXISTS direction VARCHAR(16);

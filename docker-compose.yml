@@ -1,0 +1,159 @@
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: casabus_postgres
+    environment:
+      POSTGRES_DB: casabus_db
+      POSTGRES_USER: casabus_admin
+      POSTGRES_PASSWORD: casabus_secret_password
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U casabus_admin -d casabus_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  mongodb:
+    image: mongo:7
+    container_name: casabus_mongo
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: casabus_admin
+      MONGO_INITDB_ROOT_PASSWORD: casabus_secret_password
+      MONGO_INITDB_DATABASE: casabus_db
+    ports:
+      - "27019:27017"
+    volumes:
+      - mongo_data:/data/db
+    restart: unless-stopped
+
+  mosquitto:
+    image: eclipse-mosquitto:2.0
+    container_name: casabus_mqtt
+    ports:
+      - "1883:1883"
+      - "9001:9001"
+    volumes:
+      - ./docker/mosquitto.conf:/mosquitto/config/mosquitto.conf
+      - mosquitto_data:/mosquitto/data
+      - mosquitto_logs:/mosquitto/log
+    restart: unless-stopped
+
+  ml_service:
+    environment:
+      MQTT_HOST: mosquitto
+      MQTT_PORT: 1883
+    build:
+      context: .
+      dockerfile: docker/ml_service.Dockerfile
+    container_name: casabus_ml
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  backend-spring:
+    build:
+      context: .
+      dockerfile: docker/backend-spring.Dockerfile
+    container_name: casabus_spring
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/casabus_db
+      SPRING_DATASOURCE_USERNAME: casabus_admin
+      SPRING_DATASOURCE_PASSWORD: casabus_secret_password
+      SPRING_DATA_MONGODB_URI: mongodb://casabus_admin:casabus_secret_password@mongodb:27017/casabus_db?authSource=admin
+      MQTT_BROKER_URL: tcp://mosquitto:1883
+      ML_SERVICE_URL: http://ml_service:8000
+      VITE_GOOGLE_MAPS_API_KEY: ${VITE_GOOGLE_MAPS_API_KEY:-}
+    ports:
+      - "8082:8080"
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      mongodb:
+        condition: service_started
+      mosquitto:
+        condition: service_started
+      ml_service:
+        condition: service_started
+
+  simulator:
+    build:
+      context: .
+      dockerfile: docker/simulator.Dockerfile
+    container_name: casabus_simulator
+    environment:
+      SIMULATOR_PORT: 3001
+      MQTT_BROKER_URL: mqtt://mosquitto:1883
+      ML_SERVICE_URL: http://ml_service:8000
+      SPRING_MANIFEST_URL: http://backend-spring:8080/api/transit/manifest/sumo
+      DISABLE_AUTO_FASTAPI: "1"
+    ports:
+      - "3001:3001"
+    restart: unless-stopped
+    depends_on:
+      - mosquitto
+      - ml_service
+
+  sumo:
+    build:
+      context: .
+      dockerfile: docker/sumo.Dockerfile
+    container_name: casabus_sumo
+    environment:
+      NODE_TRACI_URL: ws://simulator:3001/ws/traci
+      SPRING_MANIFEST_URL: http://backend-spring:8080/api/transit/manifest/sumo
+      SUMO_PILOT_DIR: /app/sumo/casablanca
+      SUMO_BRIDGE_HEALTH_PORT: 8081
+      SUMO_SPEED_MULTIPLIER: "1"
+      SUMO_TRAFFIC_SCENARIO: "NORMAL_FLOW"
+      SUMO_TRAFFIC_INTENSITY: "1.0"
+      SUMO_DEMAND_REGIME: "MORNING_PEAK"
+      MQTT_HOST: mosquitto
+      MQTT_PORT: 1883
+    ports:
+      - "8083:8081"
+    restart: unless-stopped
+    depends_on:
+      - simulator
+      - backend-spring
+    healthcheck:
+      test:
+        ["CMD", "python3", "-c", "import urllib.request; r=urllib.request.urlopen('http://127.0.0.1:8081/health', timeout=2); raise SystemExit(0 if r.status == 200 else 1)"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 15s
+
+  sumo-builder:
+    profiles: ["network-build"]
+    build:
+      context: .
+      dockerfile: docker/sumo-network-builder.Dockerfile
+    volumes:
+      - ./sumo/casablanca/morocco-latest.osm.pbf:/input/osm.pbf:ro
+      - ./mdb-GTFS.zip:/input/gtfs.zip:ro
+      - ./artifacts/sumo:/output
+
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/frontend.Dockerfile
+      args:
+        VITE_GOOGLE_MAPS_API_KEY: ${VITE_GOOGLE_MAPS_API_KEY:-}
+    container_name: casabus_frontend
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+    depends_on:
+      - backend-spring
+      - simulator
+
+volumes:
+  postgres_data:
+  mongo_data:
+  mosquitto_data:
+  mosquitto_logs:

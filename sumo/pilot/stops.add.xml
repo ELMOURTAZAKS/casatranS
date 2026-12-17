@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<additional>
+  <busStop id="L05_0" lane="e01_0" startPos="120" endPos="150" friendlyPos="true" name="L05 Pilot Stop 1"/>
+  <busStop id="L05_1" lane="e12_0" startPos="220" endPos="250" friendlyPos="true" name="L05 Pilot Stop 2"/>
+  <busStop id="L05_2" lane="e23_0" startPos="300" endPos="330" friendlyPos="true" name="L05 Pilot Stop 3"/>
+</additional>

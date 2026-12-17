@@ -1,0 +1,6 @@
+{
+  "name": "Casabus Transit Studio",
+  "description": "Real-time bus bunching simulation, ML arrival prediction, Casablanca GTFS explorer, and SUMO TraCI optimization dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

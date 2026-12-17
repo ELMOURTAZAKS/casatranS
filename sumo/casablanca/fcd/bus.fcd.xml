@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-16 12:29:19.621524 by gtfs2fcd.py UNKNOWN
+<configuration>
+    <gtfs value="/app/sumo/casablanca/l005-direction-samples.zip"/>
+    <date value="20260515"/>
+    <fcd value="/app/sumo/casablanca/fcd"/>
+    <modes value="bus"/>
+    <verbose value="True"/>
+    <bbox value="-7.726102,33.527515,-7.594246,33.628772"/>
+    <network value="/app/sumo/casablanca/casablanca.net.xml"/>
+    <route-output value="/app/sumo/casablanca/gtfs-mapped.rou.xml"/>
+    <additional-output value="/app/sumo/casablanca/gtfs-mapped.add.xml"/>
+    <warn-unmapped value="True"/>
+    <warning-output value="/app/sumo/casablanca/gtfs-unmapped.xml"/>
+    <min-stops value="2"/>
+</configuration>
+-->
+
+<fcd-export>
+    <timestep time="25200"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.7040305" y="33.5475154" until="0" name="Terminus Abouab Al Oulfa" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="25260"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.7046528" y="33.54949" until="60" name="Terminus Riad Al Oulfa 3" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="25320"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.703944" y="33.5520617" until="120" name="Al Wattassine" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="25380"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.7009745" y="33.5538131" until="180" name="Terminus Riad Al Oulfa" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="25500"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.697214" y="33.5561403" until="300" name="Residence Riad Al Oulfa" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="25560"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.6929197" y="33.5588748" until="360" name="Commissariat Riad Al Oulfa" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="25680"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.6939224" y="33.5655139" until="480" name="Lotissement Saklia" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="25740"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.6894898" y="33.5688526" until="540" name="Hamam Skoura" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="25980"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.7001456" y="33.5718425" until="780" name="Route De Sidi Abderrahmane" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="26160"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.7031222" y="33.5803015" until="960" name="Morocco Mall" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="26220"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.6987711" y="33.5825224" until="1020" name="Sindibad" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="26400"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.6897968" y="33.5844634" until="1200" name="Acces Plage N°13" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="26460"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.6846004" y="33.5873755" until="1260" name="Boulevard L'Ocean Atlantique" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="26640"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.6762703" y="33.591935" until="1440" name="Ain Diab" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="26760"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.6698791" y="33.5948645" until="1560" name="Cinema Megarama" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="27060"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.6598986" y="33.6032121" until="1860" name="Plage Lalla Meriem" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="27120"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.6512897" y="33.6066253" until="1920" name="Phare El Hank" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="27300"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.6416573" y="33.6035983" until="2100" name="Promenade Maritime" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="27360"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.6368941" y="33.6044778" until="2160" name="Quartier Loubila" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="27540"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.6295007" y="33.6054128" until="2340" name="Mosquee Hassan 2" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="27720"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.6209021" y="33.6058173" until="2520" name="Marina" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="27840"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.6185491" y="33.6026473" until="2640" name="Mosquee Ould El Hamra" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="28020"><vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" x="-7.6142458" y="33.5999237" until="2820" name="Terminus Casa Port" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="56820"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.6142458" y="33.5999237" until="0" name="Terminus Casa Port" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="56880"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.6182837" y="33.6024723" until="60" name="Mosquee Ould El Hamra" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="56940"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.6210634" y="33.6060646" until="120" name="Marina" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="57180"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.6296708" y="33.605436" until="360" name="Mosquee Hassan 2" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="57360"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.6368977" y="33.6047119" until="540" name="Quartier Loubila" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="57420"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.6416355" y="33.6038544" until="600" name="Promenade Maritime" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="57600"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.6510082" y="33.6067826" until="780" name="Phare El Hank" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="57720"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.6601446" y="33.603215" until="900" name="Plage Lalla Meriem" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="58020"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.6698841" y="33.5950143" until="1200" name="Cinema Megarama" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="58080"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.676855" y="33.5918781" until="1260" name="Ain Diab" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="58320"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.6851111" y="33.5872175" until="1500" name="Boulevard L'Ocean Atlantique" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="58380"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.6892537" y="33.5849752" until="1560" name="Acces Plage N°13" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="58500"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.6994576" y="33.5825989" until="1680" name="Sindibad" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="58620"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.703433" y="33.580071" until="1800" name="Morocco Mall" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="58800"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.7004229" y="33.5717241" until="1980" name="Route De Sidi Abderrahmane" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="59040"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.6896535" y="33.5687618" until="2220" name="Hamam Skoura" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="59160"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.6941174" y="33.5654673" until="2340" name="Lotissement Saklia" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="59220"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.6930908" y="33.5590058" until="2400" name="Commissariat Riad Al Oulfa" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="59340"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.69731" y="33.5563055" until="2520" name="Residence Riad Al Oulfa" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="59400"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.7006066" y="33.5542551" until="2580" name="Terminus Riad Al Oulfa" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="59460"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.7048607" y="33.5516727" until="2640" name="Al Wattassine" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="59580"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.7046528" y="33.54949" until="2760" name="Terminus Riad Al Oulfa 3" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+    <timestep time="59640"><vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" x="-7.7040305" y="33.5475154" until="2820" name="Terminus Abouab Al Oulfa" fareZone="" fareSymbol="" startFare="" speed="20"/></timestep>
+</fcd-export>

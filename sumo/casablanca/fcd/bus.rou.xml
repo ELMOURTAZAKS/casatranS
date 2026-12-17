@@ -1,0 +1,10 @@
+<routes>
+    <vehicle id="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" route="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)" type="bus" depart="25200" line="('L005_0_WEEKDAY_20260507-LJ905-48629-7014',)">
+        <param key="gtfs.route_name" value="L005"/>
+        <param key="gtfs.trip_headsign" value="Terminus Casa Port"/>
+    </vehicle>
+    <vehicle id="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" route="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)" type="bus" depart="28800" line="('L005_1_WEEKDAY_20260507-LJ905-48629-7129',)">
+        <param key="gtfs.route_name" value="L005"/>
+        <param key="gtfs.trip_headsign" value="Terminus Abouab Al Oulfa"/>
+    </vehicle>
+</routes>

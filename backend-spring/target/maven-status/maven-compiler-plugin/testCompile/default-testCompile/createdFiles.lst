@@ -1,0 +1,4 @@
+com/casabus/orchestrator/service/GeoreferencedRouteSeederTest.class
+com/casabus/orchestrator/service/DefaultGtfsFeedInitializerTest.class
+com/casabus/orchestrator/service/GtfsImportServiceDefaultFeedTest.class
+com/casabus/orchestrator/service/SnapshotAuthorityServiceTest.class

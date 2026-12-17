@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <input>
+    <net-file value="pilot.net.xml"/>
+    <route-files value="routes.rou.xml"/>
+    <additional-files value="stops.add.xml"/>
+  </input>
+  <time>
+    <begin value="0"/>
+    <end value="86400"/>
+    <step-length value="1.0"/>
+  </time>
+  <processing>
+    <time-to-teleport value="300"/>
+    <no-step-log value="true"/>
+  </processing>
+</configuration>

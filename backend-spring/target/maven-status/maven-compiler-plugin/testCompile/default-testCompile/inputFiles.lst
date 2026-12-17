@@ -1,0 +1,4 @@
+/workspace/src/test/java/com/casabus/orchestrator/service/SnapshotAuthorityServiceTest.java
+/workspace/src/test/java/com/casabus/orchestrator/service/GeoreferencedRouteSeederTest.java
+/workspace/src/test/java/com/casabus/orchestrator/service/DefaultGtfsFeedInitializerTest.java
+/workspace/src/test/java/com/casabus/orchestrator/service/GtfsImportServiceDefaultFeedTest.java
